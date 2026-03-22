@@ -192,7 +192,17 @@ cd dashboard && npx create-next-app@latest . --typescript --tailwind --app --esl
 7. **Model calibration** — Tune and improve
 
 ## Design Notes
-- Dark theme (sports/trading aesthetic)
-- Clean, data-dense — think Bloomberg terminal meets ESPN
-- Mobile-responsive (Junsu checks on phone)
+- **LIGHT THEME** — clean, premium, sexy. NOT dark mode.
+- Think: Linear meets Bloomberg meets a luxury sports brand
+- Crisp whites, subtle grays, bold accent colors for edge indicators
+- Typography-forward: large confident numbers, clean hierarchy
+- Clean, data-dense but not cluttered — whitespace is your friend
+- Mobile-first responsive (Junsu checks on phone constantly)
 - Port 8447 (avoid conflicts with other projects)
+- Smooth animations, micro-interactions, glass morphism cards
+- Color coding: emerald green (strong edge >3%), amber (moderate 1-3%), muted gray (no edge)
+
+## Betting Platform
+- Primary platform: **Robinhood** (sports betting)
+- Also uses **Kalshi** for binary contracts
+- Track bets by platform in the bet tracker
